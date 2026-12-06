@@ -13,11 +13,24 @@
 
 ## 🚀 Проекты
 
-Каждый день — новый проект в [витрине](https://github.com/artem19892406-beep/ai-automation-showcase): рабочая демо-версия, схема и описание. Полная версия и внедрение под ваш бизнес — в [Telegram](https://t.me/krd_lider).
+Регулярно — новые проекты в [витрине](https://github.com/artem19892406-beep/ai-automation-showcase): рабочая демо-версия, схема и описание. Полная версия и внедрение под ваш бизнес — в [Telegram](https://t.me/krd_lider).
 
 | № | Проект | Что решает |
 |---|---|---|
 | 01 | [AI Email Triage](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/01-ai-email-triage) | Почта сама сортируется на заявки, вопросы, счета и рекламу, сводка — в Telegram |
+| 02 | [Yard Camera Alerts](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/02-yard-camera-alerts) | Камеры во дворе: человек или машина в зоне ночью — фото и тревога в Telegram |
+| 03 | [Clinic Booking Bot](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/03-clinic-booking-bot) | Бот записывает клиентов в свободные окна и напоминает о визите |
+| 04 | [Realty Lead Scoring](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/04-realty-lead-scoring) | Заявки оцениваются по бюджету, срокам и готовности — горячие сразу риелтору |
+| 05 | [Voice to Tasks](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/05-voice-to-tasks) | Голосовое руководителя превращается в задачи с исполнителями и сроками |
+| 06 | [Owner Morning Report](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/06-owner-morning-report) | Каждое утро — продажи, заявки и отклонения от плана в одном сообщении |
+| 07 | [Invoice Parser](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/07-invoice-parser) | Счета из PDF и фото разбираются в таблицу: поставщик, ИНН, сумма, НДС |
+| 08 | [Missed Call Follow-up](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/08-missed-call-followup) | Каждый пропущенный звонок получает перезвон или SMS, никто не теряется |
+| 09 | [Review Monitor](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/09-review-monitor) | Негативные отзывы на картах — сразу владельцу с черновиком ответа |
+| 10 | [Classifieds Auto-Reply](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/10-classifieds-autoreply) | Мгновенные ответы покупателям на объявления, готовые — передаются продавцу |
+| 11 | [Meeting Notes](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/11-meeting-notes) | Из расшифровки совещания — решения, задачи и сроки по исполнителям |
+| 12 | [Price Monitor](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/12-price-monitor) | Цены конкурентов каждый день: кто подешевел, где вы дороже рынка |
+| 13 | [Resume Screening](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/13-resume-screening) | Резюме сверяются с вакансией — шорт-лист с причинами за минуты |
+| 14 | [Knowledge Base Bot](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/14-knowledge-base-bot) | Ответы сотрудникам и клиентам по регламентам компании со ссылкой на источник |
 
 ## 🧩 Что автоматизирую
 
