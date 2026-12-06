@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Артём%20Сатанов&fontSize=46&fontColor=ffffff&desc=AI-автоматизация%20для%20бизнеса&descSize=20&descAlignY=72" alt="Артём Сатанов — AI-автоматизация для бизнеса" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Артём%20Сатанов&fontSize=46&fontColor=ffffff&fontAlignY=34&desc=AI-автоматизация%20для%20бизнеса&descSize=20&descAlignY=55" alt="Артём Сатанов — AI-автоматизация для бизнеса" />
 
 **Делаю так, чтобы бизнес не держался на одном человеке.**
 Заявки, почта, отчёты, ответы клиентам и рутина — работают сами, вы видите результат в Telegram.
