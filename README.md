@@ -15,6 +15,14 @@
 
 Как это устроено именно под ваш бизнес — разбираем на консультации.
 
+## Проекты
+
+Витрина демо-версий — [ai-automation-showcase](https://github.com/artem19892406-beep/ai-automation-showcase), новый проект каждый день.
+
+| № | Проект | Что решает |
+|---|---|---|
+| 01 | [AI Email Triage](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/01-ai-email-triage) | Почта сама сортируется на заявки, вопросы, счета и рекламу, сводка — в Telegram |
+
 ## Стек
 
 Python, REST API, webhooks, n8n, OpenAI и Claude API, AI-агенты, Telegram-боты, PostgreSQL, Docker, Linux, Git.
