@@ -31,6 +31,7 @@
 | 12 | [Price Monitor](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/12-price-monitor) | Цены конкурентов каждый день: кто подешевел, где вы дороже рынка |
 | 13 | [Resume Screening](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/13-resume-screening) | Резюме сверяются с вакансией — шорт-лист с причинами за минуты |
 | 14 | [Knowledge Base Bot](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/14-knowledge-base-bot) | Ответы сотрудникам и клиентам по регламентам компании со ссылкой на источник |
+| 15 | [Sales Call QA](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/15-sales-call-qa) | Каждый звонок менеджера проверяется по скрипту продаж: балл, ошибки и совет |
 
 ## 🧩 Что автоматизирую
 
