@@ -34,6 +34,7 @@
 | 15 | [Sales Call QA](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/15-sales-call-qa) | Каждый звонок менеджера проверяется по скрипту продаж: балл, ошибки и совет |
 | 16 | [Stock Alerts](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/16-stock-alerts) | Товар, который скоро закончится, виден заранее: что и сколько заказать у каждого поставщика |
 | 17 | [Contract Checker](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/17-contract-checker) | Договор проверяется до подписи: опасные пункты с цитатой и готовой правкой, сравнение редакций |
+| 18 | [Content Repurposer](https://github.com/artem19892406-beep/ai-automation-showcase/tree/main/18-content-repurposer) | Одна статья превращается в готовые посты для Telegram, ВКонтакте, TenChat, Instagram и Reels: у каждой площадки свой формат, цифры и цитаты — только из статьи |
 
 ## 🧩 Что автоматизирую
 
